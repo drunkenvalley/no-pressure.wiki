@@ -1,5 +1,3 @@
-# Recommended accessibility tools
-
 These are tools that are recommended for accessibility testing
 
 ## Accessibility tools
